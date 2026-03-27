@@ -1,0 +1,113 @@
+/* index */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* estados */
+.estado-pendiente {
+    border: 2px solid orange !important;
+}
+
+.estado-confirmada {
+    border: 2px solid green !important;
+}
+
+.estado-rechazada {
+    border: 2px solid red !important;
+}
+/* login */
+.login-container {
+    max-width: 300px;
+    margin: 100px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.error {
+    color: red;
+    text-align: center;
+}
+/* index.html */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 12px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    text-align: center;
+    padding: 4px;
+}
+
+th {
+    background-color: #2f4f4f;
+    color: white;
+}
+
+.hora {
+    background-color: #eee;
+    font-weight: bold;
+}
+
+.reserva {
+    background-color: #8bc34a;
+    color: black;
+    font-size: 11px;
+}
+/* recervas */
+/* 🎨 COLORES POR ORIENTACIÓN */
+
+.licenciatura {
+    background-color: #4caf50;
+}
+
+.posgrado {
+    background-color: #2196f3;
+}
+
+.profesorado {
+    background-color: #ff9800;
+}
+
+.comunicacion {
+    background-color: #9c27b0;
+}
+
+.otros {
+    background-color: #607d8b;
+}
+#leyenda {
+    margin: 10px 0;
+}
+
+#leyenda span {
+    padding: 5px 10px;
+    margin-right: 8px;
+    color: white;
+    border-radius: 4px;
+    font-size: 12px;
+}

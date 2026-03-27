@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nueva Reserva</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+
+<body>
+    <div id="navbar"></div>
+    <script src="navbar.js"></script>
+
+    <h2>📌 Nueva Reserva</h2>
+
+    <form id="formReserva">
+
+        <label>Aula:</label>
+        <select id="aula_id"></select>
+
+        <label>Tipo:</label>
+        <select id="tipo_reserva_id"></select>
+
+        <label>Materia:</label>
+        <select id="materia_id"></select>
+
+        <label>Profesor:</label>
+        <select id="profesor_id"></select>
+
+        <label>Disertante (si no hay profesor):</label>
+        <input type="text" id="disertante">
+
+        <label>Título:</label>
+        <input type="text" id="titulo" required>
+
+        <label>Fecha:</label>
+        <input type="date" id="fecha" required>
+
+        <label>Hora inicio:</label>
+        <input type="time" id="hora_inicio" required>
+
+        <label>Hora fin:</label>
+        <input type="time" id="hora_fin" required>
+
+        <!-- 👇 ESTADO dinámico -->
+        <div id="estadoContainer">
+            <label>Estado:</label>
+            <select id="estado">
+                <option value="pendiente">Pendiente</option>
+                <option value="confirmada">Confirmada</option>
+                <option value="rechazada">Rechazada</option>
+            </select>
+        </div>
+
+        <button type="submit">Guardar</button>
+
+    </form>
+
+    <p id="mensaje"></p>
+
+    <script src="reserva.js"></script>
+</body>
+
+</html>
